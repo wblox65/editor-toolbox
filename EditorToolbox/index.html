@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editor Toolbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎬 Editor Toolbox</h1>
+
+    <div class="tool">
+        <h2>BPM Tapper</h2>
+        <p>Press the button to tap the beat.</p>
+        <button id="tapBtn">Tap</button>
+        <h3 id="bpm">0 BPM</h3>
+    </div>
+
+    <script src="script.js"></script>
+  <div class="tool">
+    <h2>⏱️ Video Time Calculator</h2>
+
+    <input type="text" id="time1" placeholder="2:35">
+    <input type="text" id="time2" placeholder="1:20">
+
+    <br><br>
+
+    <button onclick="calculateTime()">Calculate</button>
+
+    <h3 id="result">Total: 0:00</h3>
+</div>
+     <div class="tool">
+    <h2>📏 Resolution Guide</h2>
+
+    <ul>
+        <li>YouTube Thumbnail - 1280 × 720</li>
+        <li>YouTube Shorts - 1080 × 1920</li>
+        <li>TikTok - 1080 × 1920</li>
+        <li>Instagram Post - 1080 × 1080</li>
+        <li>Instagram Story - 1080 × 1920</li>
+    </ul>
+</div>
+</body>
+</html>
